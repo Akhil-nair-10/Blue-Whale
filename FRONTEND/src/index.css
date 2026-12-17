@@ -1,0 +1,68 @@
+
+/* ========================================
+   GLOBAL FONT
+======================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap");
+
+/* ========================================
+   GLOBAL RESET
+======================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #b9c7d1;
+  background: #080d12;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+/* ========================================
+   DOCUMENT LAYOUT
+======================================== */
+
+html,
+body,
+#root {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* ========================================
+   FORM ELEMENTS
+======================================== */
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+/* ========================================
+   TEXT SELECTION
+======================================== */
+
+::selection {
+  background: #466b78;
+  color: #e1edf1;
+}
