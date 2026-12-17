@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Send } from "lucide-react";
 
-const CHAT_API_URL = "http://localhost:5000/api/chat";
+const CHAT_API_URL = "https://blue-whale-backend.onrender.com/api/chat";
 
 const initialMessages = [
     {
